@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Descon A&E</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+
+
+
+
+        /* Extra styling for about page layout */
+        .about-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+        .about-text {
+            flex: 1;
+        }
+
+    .about-highlight {
+    background: var(--accent-color);
+    padding: 1rem;
+    border-left: 2px solid var(--primary-color);
+    border-radius: 6px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .about-highlight:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+
+        .about-image {
+              flex:  20%; 
+            
+            /* flex-direction:column-reverse; */
+           
+        }
+        .about-image img {
+            width: 80%;
+            height: 50%;
+            border-radius: 8px;
+        }
+
+  /* Image Hover Zoom */
+   .about-image {
+
+    overflow: hidden;
+    border-radius: 8px;
+
+}
+.about-image img:hover {
+    transform: scale(1,2);
+
+}
+
+
+
+
+        
+.about-text h3 {
+    color: var(--primary-color);
+    margin-top: 1rem;
+        }
+        @media(max-width: 768px) {
+            .about-container {
+                flex-direction: column;
+            }
+        }
+
+.service img {
+    border-radius: 8px;
+    margin-bottom: 10px;
+    max-height: 180px;
+    object-fit: cover;
+}
+
+
+
+.container {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      padding: 50px 10%;
+      gap: 40px;
+    }
+
+    .card {
+      flex: 1;
+      background: #09A6DF;
+      padding: 10px;
+      border-style:groove;
+      border-radius: 20px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+      color: #0056b3;
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card h2 i {
+      font-size: 24px;
+      color: #0056b3;
+    }
+
+    .card ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+
+
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        
+        <nav>
+             <div class="logo">
+                <img src="./Descon logo.jpeg" alt="Descon-logo">
+            </div>
+            <h1>Descon Architecture & Engineering Consultants</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                 <li><a href="index.html">About</a></li>
+                  <li> <a href="services.html">Services</a> </li>
+                <li><a href="contact.html">Contact</a></li>
+               
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section>
+        <h2>About Us</h2>
+        <div class="about-container">
+            <!-- Text Column -->
+            <!-- <div class="about-text">
+                <p>
+                    Descon Architecture & Engineering Consultants is a leading construction consultancy firm operating in Somalia, Kenya, and South Sudan. Our mission is to deliver quality architectural, engineering, and project management services that shape skylines and improve communities.
+                </p>
+
+                <h3>Mission Statement</h3>
+                <p>
+                    Our mission is to provide clients across East Africa with Architectural, Civil Engineering, Mechanical, and Electrical services for all types of projects and sectors. From concept planning to completion, our highly skilled professional team works together, using common sense and practical experience. DESCON prides itself on meeting modern-day engineering challenges and ensuring project success.
+                </p>
+
+                <h3>Vision Statement</h3>
+                <p>
+                    Our vision is to be the premier architectural and engineering consultancy in East Africa, recognized for delivering innovative, sustainable, and cost-effective solutions that transform communities and support economic growth.
+                </p>
+            </div> -->
+
+
+            <div class="container">
+    <!-- Vision -->
+    <div class="card">
+      <h2><i class="fas fa-eye"></i> Our Vision</h2>
+      <ul>
+        <li>To be the leading construction company recognized for delivering innovative and sustainable building solutions.</li>
+        <li>To set new standards in quality, safety, and efficiency in the construction industry.</li>
+        <li>To contribute to modern infrastructure development and shape the future skylines of our region.</li>
+        <li>To deliver high-quality construction services that exceed client expectations in cost, time, and workmanship.</li>
+      </ul>
+    </div>
+
+    <!-- Mission -->
+    <div class="card">
+      <h2><i class="fas fa-lightbulb"></i> Our Mission</h2>
+      <ul>
+        <li>To deliver high-quality construction services that exceed client expectations in cost, time, and workmanship.</li>
+        <li>To integrate innovation, technology, and sustainability into every project we undertake.</li>
+        <li>To build long-term relationships with clients, partners, and communities based on trust and integrity.</li>
+        <li>To empower our workforce by fostering a culture of professionalism, safety, and continuous learning.</li>
+      </ul>
+    </div>
+  </div>
+
+
+
+
+            <!-- Image Column -->
+            <!-- <div class="about-image">
+                
+                 <img src="https://i.pinimg.com/736x/e8/2c/08/e82c087782d016bde52997809b34b570.jpg" alt="Construction site">
+            </div> -->
+        </div>
+    </section>
+
+<!-- Our Team Section -->
+    <section>
+        <h2>Our Team</h2>
+        <div class="services">
+            <div class="service">
+                <img src="https://i.pinimg.com/1200x/58/43/d2/5843d22fc1c59aa15eeecf16b638f0c2.jpg" alt="Mohamed Ahmed - CEO" style="width:100%; border-radius:8px;">
+                <h3>Mohamed Ahmed</h3>
+                <p>Chief Executive Officer</p>
+            </div>
+            <div class="service">
+                <img src="https://i.pinimg.com/736x/aa/08/91/aa0891e0a9536fae8d91b52dc6d062a9.jpg" alt="Asha Ali - Architect" style="width:100%; border-radius:8px;">
+                <h3>Asha Ali</h3>
+                <p>Lead Architect</p>
+            </div>
+            <div class="service">
+                <img src="https://i.pinimg.com/1200x/4c/2c/26/4c2c2650b1904d0d2167af5de40a8f5d.jpg" alt="Hassan Yusuf - Engineer" style="width:100%; border-radius:8px;">
+                <h3>Hassan Yusuf</h3>
+                <p>Senior Civil Engineer</p>
+            </div>
+            <div class="service">
+                <img src="https://i.pinimg.com/736x/9e/15/b5/9e15b5e1afab2a891972848a5149e926.jpg" alt="Fatima Mohamed - Project Manager" style="width:100%; border-radius:8px;">
+                <h3>Fatima Mohamed</h3>
+                <p>Project Manager</p>
+            </div>
+            <!-- <div class="service">
+                <img src="https://i.pinimg.com/736x/9e/15/b5/9e15b5e1afab2a891972848a5149e926.jpg" alt="Abdirahman Osman - Structural Engineer" style="width:100%; border-radius:8px;">
+                <h3>Abdirahman Osman</h3>
+                <p>Structural Engineer</p>
+            </div>
+            <div class="service">
+                <img src="https://via.placeholder.com/150" alt="Leyla Hussein - Interior Designer" style="width:100%; border-radius:8px;">
+                <h3>Leyla Hussein</h3>
+                <p>Interior Designer</p> -->
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    
+<footer>
+    <div class="footer-container">
+      
+      <!-- About -->
+      <div class="footer-about">
+        <h2>Descon Architecture & Engineering Consultancy</h2>
+        <p>
+          We are committed to delivering innovative, sustainable, and world-class 
+          architectural and engineering solutions that transform spaces and inspire communities.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+         <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p><i class="fas fa-map-marker-alt"></i> KM4, Mogadishu, Somalia</p>
+        <p><i class="fas fa-phone"></i> +252 61 6000000</p>
+        <p><i class="fas fa-envelope"></i> info@descon.so</p>
+
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+      &copy; 2025 Descon Architecture & Engineering Consultancy. All Rights Reserved.
+    </div>
+  </footer>
+
+
+
+
+</body>
+</html>
